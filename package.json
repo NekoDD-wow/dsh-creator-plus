@@ -12,7 +12,7 @@
     "./package.json": "./package.json"
   },
   "files": ["index.js", "lib", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
-  "license": "BSD-3-Clause",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "test": "node --test test/*.test.js",
     "verify-preset": "node scripts/verify-preset.mjs"

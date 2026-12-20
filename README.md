@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/NekoDD-wow/dsh-creator-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/NekoDD-wow/dsh-creator-plus/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/NekoDD-wow/dsh-creator-plus?label=release)](https://github.com/NekoDD-wow/dsh-creator-plus/releases)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 **v0.1.6** · DSH Host 插件 · 包名 `@dsh-external/dsh-creator-plus`
 
